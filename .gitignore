@@ -1,10 +1,19 @@
+# Node
 node_modules/
-frontend/node_modules/
-backend/node_modules/
+npm-debug.log
+
+# Python / ML Service
 __pycache__/
-.pytest_cache/
-.venv/
+*.py[cod]
+*$py.class
 venv/
+env/
+artifacts/*.joblib
+
+# Environments (CRITICAL)
 .env
-*.pyc
-dist/
+.env.local
+
+# OS generated files
+.DS_Store
+Thumbs.db
