@@ -1,0 +1,44 @@
+(node:5796) [MONGOOSE] Warning: Duplicate schema index on {"email":1} found. This is often due to declaring an index using both "index: true" and "schema.index()". Please remove the duplicate index definition.
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:5796) [MONGOOSE] Warning: Duplicate schema index on {"wardCode":1} found. This is often due to declaring an index using both "index: true" and "schema.index()". Please remove the duplicate index definition.
+Failed to start backend: MongooseServerSelectionError: getaddrinfo ENOTFOUND mongodb
+    at _handleConnectionErrors (D:\Projects\EDI_05\node_modules\mongoose\lib\connection.js:1169:11)
+    at NativeConnection.openUri (D:\Projects\EDI_05\node_modules\mongoose\lib\connection.js:1100:11)
+    at async connectDatabase (file:///D:/Projects/EDI_05/backend/src/config/database.js:5:3)
+    at async startServer (file:///D:/Projects/EDI_05/backend/src/server.js:27:5) {
+  errorLabelSet: Set(0) {},
+  reason: TopologyDescription {
+    type: 'Unknown',
+    servers: Map(1) { 'mongodb:27017' => [ServerDescription] },
+    stale: false,
+    compatible: true,
+    heartbeatFrequencyMS: 10000,
+    localThresholdMS: 15,
+    setName: null,
+    maxElectionId: null,
+    maxSetVersion: null,
+    commonWireVersion: 0,
+    logicalSessionTimeoutMinutes: null
+  },
+  code: undefined,
+  cause: TopologyDescription {
+    type: 'Unknown',
+    servers: Map(1) { 'mongodb:27017' => [ServerDescription] },
+    stale: false,
+    compatible: true,
+    heartbeatFrequencyMS: 10000,
+    localThresholdMS: 15,
+    setName: null,
+    maxElectionId: null,
+    maxSetVersion: null,
+    commonWireVersion: 0,
+    logicalSessionTimeoutMinutes: null
+  }
+}
+npm error Lifecycle script `start` failed with error:
+npm error code 1
+npm error path D:\Projects\EDI_05\backend
+npm error workspace backend@0.1.0
+npm error location D:\Projects\EDI_05\backend
+npm error command failed
+npm error command C:\WINDOWS\system32\cmd.exe /d /s /c node src/server.js

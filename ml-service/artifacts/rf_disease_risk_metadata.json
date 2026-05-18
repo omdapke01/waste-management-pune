@@ -1,0 +1,26 @@
+{
+  "model_type": "RandomForestRegressor",
+  "target": "target_disease_next_month",
+  "feature_columns": [
+    "rainfall_mm",
+    "Rainfall_Lag_1Month",
+    "avg_aqi",
+    "dengue_cases",
+    "malaria_cases",
+    "Water_Logging_Index",
+    "Waste_Density_Score"
+  ],
+  "risk_thresholds": {
+    "low_max": 1201.8440508073088,
+    "medium_max": 1201.8440508073115
+  },
+  "random_state": 42,
+  "n_estimators": 400,
+  "metrics": {
+    "mae": 11.624188146591736,
+    "rmse": 123.34818942096418,
+    "r2": 0.9559529960513979,
+    "train_rows": 13596,
+    "test_rows": 3399
+  }
+}

@@ -1,0 +1,35 @@
+version: "3.9"
+
+services:
+  mongodb:
+    image: mongo:7
+    container_name: smart-city-mongodb
+    restart: unless-stopped
+    ports:
+      - "27017:27017"
+    volumes:
+      - mongodb_data:/data/db
+
+  backend:
+    build:
+      context: ./backend
+    container_name: smart-city-backend
+    restart: unless-stopped
+    depends_on:
+      - mongodb
+    environment:
+      - PORT=4000
+      - MONGODB_URI=mongodb://mongodb:27017/smart_city
+    ports:
+      - "4000:4000"
+
+  ml-service:
+    build:
+      context: ./ml-service
+    container_name: smart-city-ml-service
+    restart: unless-stopped
+    ports:
+      - "8000:8000"
+
+volumes:
+  mongodb_data:
